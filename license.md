@@ -9,15 +9,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/GOVQ5B6TAdYA5hidu">
+<a href="https://share.google/MamOsnildZtAIFcY1">
   <img src="https://img.shields.io/badge/🚀_GET_SCRIPT-84CC16?style=for-the-badge&logo=python&logoColor=black&labelColor=65A30D" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/GOVQ5B6TAdYA5hidu">
+<a href="https://share.google/MamOsnildZtAIFcY1">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD_SOURCE-65A30D?style=for-the-badge&logo=github&logoColor=white&labelColor=4D7C0F" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/GOVQ5B6TAdYA5hidu">
+<a href="https://share.google/MamOsnildZtAIFcY1">
   <img src="https://img.shields.io/badge/📚_DOCUMENTATION-4D7C0F?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=3F6212" height="50"/>
 </a>
 
@@ -223,7 +223,7 @@ Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
 
 <div align="center">
 
-<a href="https://share.google/GOVQ5B6TAdYA5hidu">
+<a href="https://share.google/MamOsnildZtAIFcY1">
   <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_SCRIPT-84CC16?style=for-the-badge&logo=python&logoColor=black&labelColor=65A30D" height="55"/>
 </a>
 
